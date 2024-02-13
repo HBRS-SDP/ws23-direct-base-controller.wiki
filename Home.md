@@ -1,6 +1,5 @@
-
-## Topic: Direct Base Controller
-
+## Direct Base Controller - Wiki
+This is the wiki page of youbot project. Youbot is a robot who receives a target positition. The main node here is named "direct_base_controller", which receives the target position. It calculates the error (difference) between the target position and the base frame. If there is no difference then the youbot stops. Otherwise, the youbot moves as long as it is has not reached to its destination or it has not found any obstacles within its collision distance. Also the youbot contains a speed limiter which makes sure it will never exceeds the maximum speed limit. Below is a flowchart of the system.
 
 
 ![Screenshot 2023-11-27 131459](https://github.com/HBRS-SDP/ws23-direct-base-controller/assets/71880369/b45a3c06-95e6-4844-af8b-c3743b003d18)
@@ -11,9 +10,8 @@ This repository is a port from [here](https://github.com/b-it-bots/mas_navigatio
 
 ------------------------------------------------------
 
-
-#### Below are the class links:
-
+### Codes:
+#### This project is a c++ translation of a previously developed project in ROS 1 using python, In the following you may find the original codes for the different components.
 Class ComponentWisePoseErrorMonitor [Click here](https://github.com/b-it-bots/mas_common_robotics/blob/noetic/mcr_monitoring/mcr_geometric_relation_monitors/ros/src/mcr_geometric_relation_monitors_ros/component_wise_pose_error_monitor.py).
 
 Class ComponentWisePoseErrorCalculator [Click here](https://github.com/b-it-bots/mas_common_robotics/blob/noetic/mcr_manipulation/mcr_manipulation_measurers/ros/src/mcr_manipulation_measurers_ros/component_wise_pose_error_calculator.py).
@@ -23,3 +21,14 @@ Class TwistSynchronizer [Click here](https://github.com/b-it-bots/mas_common_rob
 Class TwistLimiter [Click here](https://github.com/b-it-bots/mas_common_robotics/blob/noetic/mcr_controllers/mcr_twist_limiter/ros/src/mcr_twist_limiter_ros/twist_limiter.py).
 
 Class TwistController [Click here](https://github.com/b-it-bots/mas_common_robotics/blob/noetic/mcr_controllers/mcr_twist_controller/ros/src/mcr_twist_controller_ros/twist_controller.py).
+
+------------------------------------------------------
+
+### Visualization:
+1. Under the [link](https://youtu.be/dCNE8KJjhm4) you may find the performance of youbot without any obstacles.
+
+
+2. Under the [link](https://youtu.be/9GrpPlnJtbE) you may find the performance of youbot with obstacles. 
+
+
+3. Under the [link](https://youtu.be/RXQewrwJDi8) you may find the performance of youbot with node life cycle feature.
