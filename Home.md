@@ -32,3 +32,14 @@ Class TwistController [Click here](https://github.com/b-it-bots/mas_common_robot
 
 
 3. Under the [link](https://youtu.be/RXQewrwJDi8) you may find the performance of youbot with node life cycle feature.
+
+------------------------------------------------------
+
+### Passed User Stories:
+We met all five user stories defined for the youbot performance.
+
+1. The codes are written in c++ for ROS 2 (rolling) environment.
+2. The youbot moves towards the arbitrary target position.
+3. The youbot employs the lifecycle node.
+4. The parameters in the project are configurable.
+5. The obstacle avoidance is the last user story defind for the youbot.
