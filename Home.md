@@ -45,4 +45,5 @@ We met all five user stories defined for the youbot performance.
 ------------------------------------------------------
 
 ### Parameter Configuration:
+In each run you change the parameter of the youbot using the config.yaml file.
 ![param config](https://github.com/HBRS-SDP/ws23-direct-base-controller/assets/113184357/c94dee90-a622-4a26-b051-de4ef791997d)
