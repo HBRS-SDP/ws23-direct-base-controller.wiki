@@ -4,8 +4,6 @@ This is the wiki page of youbot project. Youbot is a robot who receives a target
 
 ![Screenshot 2023-11-27 131459](https://github.com/HBRS-SDP/ws23-direct-base-controller/assets/71880369/b45a3c06-95e6-4844-af8b-c3743b003d18)
 
-
-
 This repository is a port from [here](https://github.com/b-it-bots/mas_navigation/tree/melodic/mcr_direct_base_controller).
 
 ------------------------------------------------------
