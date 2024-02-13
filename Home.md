@@ -41,3 +41,8 @@ We met all five user stories defined for the youbot performance.
 3. The youbot employs the lifecycle node.
 4. The parameters in the project are configurable.
 5. The obstacle avoidance is the last user story defind for the youbot.
+
+------------------------------------------------------
+
+### Parameter Configuration:
+![param config](https://github.com/HBRS-SDP/ws23-direct-base-controller/assets/113184357/c94dee90-a622-4a26-b051-de4ef791997d)
